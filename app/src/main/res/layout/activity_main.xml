@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090909"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+
+    <!--Layout main -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/musicTXT"
+            android:layout_width="wrap_content"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:text="Music"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/PocastsTXT"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Podcasts"
+            android:textColor="#A49B9B"
+            android:textSize="34sp" />
+    </LinearLayout>
+
+
+    <!--layout textos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/plalist_Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="playlist"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/artist_Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="artist"
+            android:textColor="#A49B9B"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/album_Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="album"
+            android:textColor="#A49B9B"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+    <!--bagulho mto maneiro da barrinha verde em baixo do texto escrito playlists -->
+    <View
+        android:id="@+id/Linha"
+        android:layout_width="90dp"
+        android:layout_height="3dp"
+        android:layout_weight="0"
+        android:background="#41C341" />
+
+    <LinearLayout
+        android:id="@+id/Terceiro"
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:orientation="horizontal">
+
+    </LinearLayout>
+
+
+
+
+    <!--layout create -->
+    <LinearLayout
+        android:id="@+id/create_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/Create_playlistImg"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/createPlaylist" />
+
+        <TextView
+            android:id="@+id/Create_playlistText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="24dp"
+            android:layout_weight="0"
+            android:text="Create playlist"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+
+
+
+    <!--layout liked songs -->
+    <LinearLayout
+        android:id="@+id/liked_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/Liked_Img"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/likedSongs" />
+
+        <LinearLayout
+            android:id="@+id/Liked_aux"
+            android:layout_width="267dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="15dp">
+
+            <TextView
+                android:id="@+id/liked_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Liked songs"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/Songs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6 songs"
+                android:textColor="#A49B9B"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+
+    <!--Playlist 1 layout -->
+    <LinearLayout
+        android:id="@+id/playlist1_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/playlist1_img"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/sabrina" />
+
+        <LinearLayout
+            android:id="@+id/Playlist1_aux"
+            android:layout_width="267dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="15dp">
+
+            <TextView
+                android:id="@+id/playlist1_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This is Sabrina Carpenter"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/playlist1_subtext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="by Spotify"
+                android:textColor="#A49B9B"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+    <!--Playlist 2 layout -->
+    <LinearLayout
+        android:id="@+id/playlist2_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/playlist2_img"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/album2" />
+
+        <LinearLayout
+            android:id="@+id/Playlist2_aux"
+            android:layout_width="267dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="15dp">
+
+            <TextView
+                android:id="@+id/playlist2_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CHROMAKOPIA"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/playlist2_subtext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tyler, The Creator"
+                android:textColor="#A49B9B"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+
+    <!--Playlist 3 layout -->
+    <LinearLayout
+        android:id="@+id/playlist3_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/playlist3_img"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/negativeSpaces" />
+
+        <LinearLayout
+            android:id="@+id/Playlist3_aux"
+            android:layout_width="267dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="15dp">
+
+            <TextView
+                android:id="@+id/playlist3_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Negative Spaces"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/playlist3_subtext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Poppy"
+                android:textColor="#A49B9B"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+    <!--Playlist 4 layout -->
+    <LinearLayout
+        android:id="@+id/playlist4_layout"
+        android:layout_width="match_parent"
+        android:layout_height="81dp"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/playlist4_img"
+            android:layout_width="78dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/forro" />
+
+        <LinearLayout
+            android:id="@+id/Playlist4_aux"
+            android:layout_width="267dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="15dp">
+
+            <TextView
+                android:id="@+id/playlist4_text"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:text="Top Forro 2023 ⭐ As Mais Tocadas"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/playlist4_subtext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="by Top Lists"
+                android:textColor="#A49B9B"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
